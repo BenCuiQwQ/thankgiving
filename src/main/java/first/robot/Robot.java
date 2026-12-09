@@ -1,9 +1,9 @@
 // Copyright (c) FIRST and other WPILib contributors.
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
-// FRC Team: YOUR_TEAM_NUMBER
-// Season: YOUR_SEASON_YEAR
-// Contributor: YOUR_NAME
+// FRC Team: 4373
+// Season: 2027
+// Contributor: Ben Cui
 package first.robot;
 
 import org.wpilib.command2.Command;
